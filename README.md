@@ -1,6 +1,6 @@
 # Character Roster
 
-899 playable characters.
+924 playable characters.
 
 
 ## Pokemon (528)
@@ -113,9 +113,9 @@
 `reimu` `reimu2` `marisa` `marisa2` `remilia` `remilia2` `sanae` `alice` `aya` `shameimaru` `cirno` `cirno2` `hong2` `meiling2` `hong` `meiling` `iku` `nagae` `suwako` `moriya` `utsuho` `reiuji` `flandre` `scarlet` `flandre2` `scarlet2` `patchouli` `knowledge` `nitori` `kawashiro` `sakuya` `izayoi` `touhou` `touhou2` `touhou3` `touhou4` `touhou5` `touhou6` `touhou7` `touhou8` `touhou9` `touhou10` `touhou11` `touhou12` `touhou13` `touhou14` `touhou15` `touhou16` `touhou17`
 
 
-## King of Fighters (1)
+## King of Fighters (26)
 
-`iori`
+`iori` `andy` `athena` `benimaru` `brian` `chang` `chin` `choi` `daimon` `heavyd` `heidern` `joe` `kensou` `kim` `king` `kyo` `lucky` `mai` `mature` `robert` `rugal` `ryo` `takuma` `terry` `vice` `yuri`
 
 
 ## Evangelion (4)
